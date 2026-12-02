@@ -36,16 +36,16 @@ only requirement it needs is the correct date and time on the
 computer where it's installed.<br>
 </p>
 
-<br><br>
+<br>
 <p><img src="WinTOTiP.jpg">
 <br><br>
 </p>
-<br><br>
+<br>
 
 	INSTALLATION
-<br><br>
-<p>
 
+<br>
+<p>
 	- Download from the /Packages repository the WinTOTiP Pack
 and unpack it in your favourite folder on the disc of a machine or
 on a USB key;<br>
@@ -59,7 +59,7 @@ problem.<br>
 
 	EXECUTION
 
-<br><br>
+<br>
 <p>
 	- In the installation folder, start WinTOTiP; the 
 main window will open and a sequence of passwords will
