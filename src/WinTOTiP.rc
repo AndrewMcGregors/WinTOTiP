@@ -1,0 +1,125 @@
+ /*
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ +                                                                  +
+ +                                                                  +
+ + WinTOTiP 	A simple Time-based One Time Passwords generator.   +
+ +                                                                  +
+ +                                                                  +
+ +              This file is part of the WinTOTiP distribution.     +
+ +                                                                  +
+ +                                                                  +
+ +                                                                  +
+ +                                                                  +  
+ + Author:  Andrew McGregor, <andrew.drunkyduck@gmail.com>          +
+ +                                                                  +
+ +          Copyright 2026 Andrew McGregor.                         +
+ +                                                                  +
+ +                                                                  +
+ +                                                                  +
+ +                                                                  +  
+ +  This program is free software; you can redistribute it          +
+ +  and/or modify it under the terms of the GNU General Public      +
+ +  License as published by the Free Software Foundation;           +
+ +  either version 2 of the License, or any later version.          +
+ +                                                                  +
+ +  This program is distributed in the hope that it will be useful  +
+ +  but WITHOUT ANY WARRANTY; without even the implied warranty of  +
+ +  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the   +
+ +  GNU General Public License for more details.                    +
+ +                                                                  +
+ +  You should have received a copy of the GNU General Public       +
+ +  License along with this program; if not, write to the Free      +
+ +  Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139,   +
+ +  USA.                                                            +
+ +                                                                  +
+ +                                                                  +
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ */
+
+
+
+#include <windows.h>
+#include <winuser.h>
+#include "resource.h"
+
+
+
+#ifndef UPDOWN_CLASS
+#define UPDOWN_CLASS L"msctls_updown32"
+#endif
+
+#ifndef PROGRESS_CLASS
+#define PROGRESS_CLASS L"msctls_progress32"
+#endif
+
+#ifndef STATUS_CLASS
+#define STATUS_CLASS L"msctls_statusbar32"
+#endif
+
+
+
+MainMenu MENU DISCARDABLE
+BEGIN
+        POPUP "&Options"
+        BEGIN
+                MENUITEM "P&ause",       		IDM_PAUSE
+                MENUITEM SEPARATOR                
+                MENUITEM "E&xit WinTOTiP",		IDM_EXIT
+        END
+END
+
+
+
+MAINICON ICON "WinTOTiP.ico"
+
+
+
+
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x17L
+
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+
+BEGIN
+    BLOCK "StringFileInfo"
+
+    BEGIN
+        BLOCK "040004b0"
+
+        BEGIN
+
+            VALUE "Comments", "No comment"
+            VALUE "CompanyName", "Andrew McGregor Productions"
+            VALUE "FileDescription", "A Time-based One Time Password generator"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "WinTOTiP.exe"
+            VALUE "LegalCopyright", "Copyright 2026 Github and WinTOTiP devepelors"
+            VALUE "OriginalFilename", "WinTOTiP.exe"
+            VALUE "ProductName", "WinTOTiP"
+            VALUE "ProductVersion", "1.0.0.0"
+
+        END
+    END
+
+    BLOCK "VarFileInfo"
+
+    BEGIN
+
+        VALUE "Translation", 0x400, 1200
+
+    END
+END
+
+
+

@@ -1,0 +1,20 @@
+
+The authors of the source code in the encryption
+
+algorithm used by WinTOTiP are unknown developers; 
+
+code with a note of copyright at the top of the file
+
+was written by WinTOTiP developers.
+
+Some  of the  original encryption code  has been  
+
+modified and adapted to the new project.
+
+Many thanks to unknown developers for the 
+
+beautiful code they gifted to the world.
+
+
+
+
